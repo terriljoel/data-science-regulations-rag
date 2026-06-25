@@ -1,0 +1,9 @@
+python-dotenv 
+openai 
+langchain 
+langchain-community 
+langgraph 
+chromadb 
+azure-storage-blob 
+tiktoken
+pypdf
